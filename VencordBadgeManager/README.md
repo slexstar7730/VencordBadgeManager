@@ -26,7 +26,7 @@ pnpm inject
 
 Restart Discord after installation.
 
-Discord Support : @yediyirmi
+Discord Support : @7.730
 
 ## Notes
 
